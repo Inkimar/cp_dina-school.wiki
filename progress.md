@@ -49,3 +49,6 @@ ingimar@Ingimar-HP ~/repos/inkimar-github/cp_dina-school/js/6-react-app/todos **
 
 > Note that the development build is not optimized.
 > To create a production build, use yarn build.
+
+open 'http://localhost:3000/'
+
