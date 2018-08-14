@@ -35,3 +35,8 @@ Check the render method of `TodosList`. See https://fb.me/react-warning-keys for
 
 
 solution ? 
+https://reactjs.org/tutorial/tutorial.html
+
+
+**fetch and post**
+https://googlechrome.github.io/samples/fetch-api/fetch-post.html
