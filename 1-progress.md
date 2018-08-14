@@ -1,5 +1,7 @@
 use chrome and check the 'console' in 'developer tools' - you should see the error there.
 
+https://egghead.io/lessons/react-add-custom-proptype-validation-to-react-components
+
 `import React from 'react'`
 
 `class App extends React.Component {`
