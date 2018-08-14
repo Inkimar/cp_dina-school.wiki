@@ -22,11 +22,16 @@ Adding to the nodejs todos.json
     `'Origin, X-Requested-With, Content-Type, Accept'`
   `)`
   `next()`
-
-# Frontend
-
-* Check the render method of `TodosList`. See https://fb.me/react-warning-keys for more information.
-*     in li (at AppTodos.js:21)
-*     in TodosList (at index.js:8)
 `}`
 
+# Frontend
+Getting an error
+
+**Warning: Each child in an array or iterator should have a unique "key" prop.**
+
+Check the render method of `TodosList`. See https://fb.me/react-warning-keys for more information.
+    in li (at AppTodos.js:21)
+    in TodosList (at index.js:8)
+
+
+solution ? 
