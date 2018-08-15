@@ -5,12 +5,6 @@ use-react-ref-to-get-a-reference-to-specific-components
 Hantera 2 fält.
 
 
-axios för att hämta:
-https://www.robinwieruch.de/react-fetching-data/#react-fetch-data-axios
-
-https://alligator.io/react/axios-react/
-yarn add axios
-
 
 # Backend
 Adding to the nodejs todos.json
@@ -34,9 +28,21 @@ Check the render method of `TodosList`. See https://fb.me/react-warning-keys for
     in TodosList (at index.js:8)
 
 
-solution ? 
+solution ? does not seem to be  problem
 https://reactjs.org/tutorial/tutorial.html
 
 
 **fetch and post**
-https://googlechrome.github.io/samples/fetch-api/fetch-post.html
+https://stackoverflow.com/questions/44996357/react-fetch-post-request
+
+` fetch('http://localhost:4001/todos', {`
+      `method: 'post',`
+      `headers: { 'Content-Type': 'application/json' },`
+      `body: JSON.stringify(test),`
+    `})`
+      `.then(function(response) {`
+        `return response.json()`
+      `})`
+      `.then(function(data) {`
+        `console.log('create an Item' + test)`
+      `})`
